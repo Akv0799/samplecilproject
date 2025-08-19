@@ -114,7 +114,7 @@ export default defineConfig([
     },
   },
 
-  === BLOCK JSX IN .TS FILES ===
+  // === BLOCK JSX IN .TS FILES ===
   {
     files: ["**/*.ts"],
     rules: {

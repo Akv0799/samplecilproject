@@ -14,7 +14,7 @@ const Sidebar = () => {
     <div>
       <div>Sidebar</div>
       <LinkGenerator
-        level={levels.three}
+        level={levels.two}
         linkData={routeConfig}
         ShowIn={showInOptionsEnum.showInSidebar}
       />
